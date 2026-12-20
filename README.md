@@ -112,11 +112,11 @@ I'm currently open to:
 ## 📫 Contact
 
 <p align="center">
+  <a href="mailto:paswanaaditya007@gmail.com"><img src="https://img.shields.io/badge/Email-paswanaaditya007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/aaditya-paswan-49030a375/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Kenmathyu"><img src="https://img.shields.io/badge/GitHub-Kenmathyu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<!-- To add LinkedIn, insert this inside the <p> above, with your own profile URL:
-<a href="https://www.linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
--->
+<p align="center">I'm open to professional opportunities, freelance projects and collaborations.</p>
 
 <p align="center"><i>Thanks for visiting! ⭐</i></p>
